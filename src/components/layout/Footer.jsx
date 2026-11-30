@@ -141,8 +141,8 @@ const Footer = () => {
                 Talent and management solutions for a connected world.
               </p>
               <img
-                src="/isi-mark.png"
-                alt="ISI Mark"
+                src="/iso-world.png"
+                alt="ISO World logo"
                 loading="lazy"
                 decoding="async"
                 className="h-9 w-auto shrink-0 rounded bg-white p-1 object-contain shadow-sm"
