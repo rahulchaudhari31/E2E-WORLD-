@@ -145,7 +145,7 @@ const Footer = () => {
                 alt="ISO World logo"
                 loading="lazy"
                 decoding="async"
-                className="h-9 w-auto shrink-0 rounded bg-white p-1 object-contain shadow-sm"
+                className="h-12 w-auto shrink-0 rounded bg-white p-1 object-contain shadow-sm sm:h-14"
               />
             </div>
           </Container>
