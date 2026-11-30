@@ -136,9 +136,18 @@ const Footer = () => {
             <p>
               &copy; {year} e2e World Group. All rights reserved.
             </p>
-            <p className="text-slate-400">
-              Talent and management solutions for a connected world.
-            </p>
+            <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 lg:justify-end">
+              <p className="text-slate-400">
+                Talent and management solutions for a connected world.
+              </p>
+              <img
+                src="/isi-mark.png"
+                alt="ISI Mark"
+                loading="lazy"
+                decoding="async"
+                className="h-9 w-auto shrink-0 rounded bg-white p-1 object-contain shadow-sm"
+              />
+            </div>
           </Container>
         </div>
       </footer>
