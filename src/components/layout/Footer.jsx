@@ -42,24 +42,23 @@ const Footer = () => {
                 {footerContent.tagline}
               </p>
               <div className="mt-6 flex flex-wrap items-center gap-3">
-                <div className="inline-flex items-center justify-center rounded-xl bg-white/5 px-4 py-3 ring-1 ring-white/10">
-                  <img
-                    src={images.groupBadge}
-                    alt="REC Corporate Member badge"
-                    loading="lazy"
-                    decoding="async"
-                    className="h-24 w-auto object-contain sm:h-28"
-                  />
-                </div>
-                <div className="inline-flex items-center justify-center rounded-xl bg-white p-1 ring-1 ring-white/10">
-                  <img
-                    src="/iso-world.png"
-                    alt="ISO World logo"
-                    loading="lazy"
-                    decoding="async"
-                    className="h-24 w-auto object-contain sm:h-28"
-                  />
-                </div>
+                {[
+                  { src: images.groupBadge, alt: 'REC Corporate Member badge' },
+                  { src: '/iso-world.png', alt: 'ISO World logo' },
+                ].map((badge) => (
+                  <div
+                    key={badge.alt}
+                    className="inline-flex h-24 w-24 items-center justify-center rounded-xl bg-white/10 p-2 ring-1 ring-white/20 sm:h-28 sm:w-28"
+                  >
+                    <img
+                      src={badge.src}
+                      alt={badge.alt}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-full w-full object-contain"
+                    />
+                  </div>
+                ))}
               </div>
             </div>
 
