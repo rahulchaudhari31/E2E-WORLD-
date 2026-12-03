@@ -41,14 +41,25 @@ const Footer = () => {
               <p className="mt-5 max-w-xs text-sm leading-relaxed text-slate-400">
                 {footerContent.tagline}
               </p>
-              <div className="mt-6 inline-flex items-center justify-center rounded-xl bg-white/5 px-4 py-3 ring-1 ring-white/10">
-                <img
-                  src={images.groupBadge}
-                  alt="e2e World Group badge"
-                  loading="lazy"
-                  decoding="async"
-                  className="h-24 w-auto object-contain sm:h-28"
-                />
+              <div className="mt-6 flex flex-wrap items-center gap-3">
+                <div className="inline-flex items-center justify-center rounded-xl bg-white/5 px-4 py-3 ring-1 ring-white/10">
+                  <img
+                    src={images.groupBadge}
+                    alt="REC Corporate Member badge"
+                    loading="lazy"
+                    decoding="async"
+                    className="h-24 w-auto object-contain sm:h-28"
+                  />
+                </div>
+                <div className="inline-flex items-center justify-center rounded-xl bg-white p-1 ring-1 ring-white/10">
+                  <img
+                    src="/iso-world.png"
+                    alt="ISO World logo"
+                    loading="lazy"
+                    decoding="async"
+                    className="h-24 w-auto object-contain sm:h-28"
+                  />
+                </div>
               </div>
             </div>
 
@@ -140,13 +151,6 @@ const Footer = () => {
               <p className="text-slate-400">
                 Talent and management solutions for a connected world.
               </p>
-              <img
-                src="/iso-world.png"
-                alt="ISO World logo"
-                loading="lazy"
-                decoding="async"
-                className="h-12 w-auto shrink-0 rounded bg-white p-1 object-contain shadow-sm sm:h-14"
-              />
             </div>
           </Container>
         </div>
