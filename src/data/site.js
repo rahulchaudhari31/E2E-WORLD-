@@ -67,6 +67,22 @@ export const contactSubjects = [
   'Not sure',
 ];
 
+/*
+ * Each enquiry is routed to the inbox of the company the visitor selects.
+ * Used by utils/sendContact to tell the backend which address should receive
+ * the submission.
+ */
+export const contactRecipients = {
+  'e2e HRC': 'cv@e2ehrc.com',
+  'e2e Infosys': 'info@e2einfosys.com',
+  'elite PiC': 'immigration@elitepic.co.uk',
+  'e2e Cyber Solutions': 'services@e2ecybersolutions.com',
+  'Not sure': 'info@e2eworld.co.uk',
+};
+
+export const resolveContactRecipient = (subject) =>
+  contactRecipients[subject] || contactRecipients['Not sure'];
+
 /* ──────────────────── Navigation ──────────────────── */
 export const navigation = [
   { label: 'Home', path: '/' },

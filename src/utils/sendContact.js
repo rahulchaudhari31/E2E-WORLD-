@@ -1,15 +1,40 @@
 /**
  * sendContact — Central contact submission helper.
  *
- * TODO: Replace the simulated delay below with EmailJS or a backend API call.
- * Example:
- *   import emailjs from '@emailjs/browser';
- *   return emailjs.send(serviceId, templateId, payload, publicKey);
+ * The form posts to your backend endpoint, which is responsible for actually
+ * sending the email. Each submission includes the recipient inbox for the
+ * company the visitor selected (see contactRecipients in data/site.js).
+ *
+ * Configure the API URL with VITE_CONTACT_ENDPOINT (defaults to /api/contact).
  */
-const sendContact = async () => {
-  await new Promise((resolve) => setTimeout(resolve, 1400));
+import { resolveContactRecipient } from '../data/site';
 
-  return { success: true };
+const endpoint = import.meta.env.VITE_CONTACT_ENDPOINT || '/api/contact';
+
+const sendContact = async ({ name, email, phone, subject, message }) => {
+  const to = resolveContactRecipient(subject);
+
+  const response = await fetch(endpoint, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Accept: 'application/json',
+    },
+    body: JSON.stringify({
+      name,
+      email,
+      phone,
+      subject,
+      message,
+      to,
+    }),
+  });
+
+  if (!response.ok) {
+    throw new Error(`Contact request failed with status ${response.status}`);
+  }
+
+  return response.json().catch(() => ({ success: true }));
 };
 
 export default sendContact;

@@ -60,7 +60,7 @@ const ventures = [
     contactInfo: {
       address: 'Unit 2, 1204B Stratford Road, Hall Green, Birmingham, B28 8HN, UK',
       phone: '+44 (0) 121 778 2400',
-      email: 'info@e2ehrc.co.uk',
+      email: 'cv@e2ehrc.com',
       hours: 'Monday to Friday, 9am to 6pm',
     },
     regions: ['United Kingdom', 'Middle East', 'South East Asia'],
@@ -262,7 +262,7 @@ const ventures = [
     contactInfo: {
       address: '1204B Stratford Road, Birmingham, B28 8HN, UK',
       phone: '0121 271 0369',
-      email: 'info@e2ecybersolutions.com',
+      email: 'services@e2ecybersolutions.com',
     },
     regions: ['United Kingdom', 'Global'],
     color: '#EF4444',
