@@ -159,14 +159,14 @@ export const timeline = [
     year: '2016',
     title: 'Immigration expertise takes shape',
     description:
-      'Immigration services evolved into a dedicated business with the establishment of Elite PiC, registered with the Immigration Advice Authority (IAA).',
+      'UK Immigration services evolved into a dedicated business with the establishment of Elite PiC, registered with the Immigration Advice Authority (IAA).',
     placeholder: false,
   },
   {
     year: '2018',
     title: 'Building a complete growth partnership',
     description:
-      'e2e Cyber Solutions was established, bringing digital marketing, web development, cybersecurity and CRM, BI Solutions together to become a one-stop growth partner for businesses.',
+      'e2e Cyber Solutions was established, bringing digital marketing, web development, cybersecurity, bespoke software development, BI solutions and CRM together to become a one-stop growth partner for businesses.',
     placeholder: false,
   },
 ];

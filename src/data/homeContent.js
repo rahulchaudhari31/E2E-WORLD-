@@ -83,8 +83,8 @@ export const companiesSection = {
       slug: 'e2e-hrc',
       url: 'https://www.e2ehrc.co.uk/',
       description:
-        'The cornerstone of the group, providing end-to-end recruitment and HR services for multiple sectors across the UK, with a presence in the Middle East, South East Asia and the UK.',
-      tags: ['Recruitment', 'HR', 'Global Talent'],
+        'The cornerstone of the group, providing end-to-end recruitment and HR services for multiple sectors like Hospitality, Healthcare, Manufacturing and many more across the UK, with a presence in the Middle East, South East Asia and the UK.',
+      tags: ['Recruitment', 'HR', 'Global Talent', 'Talent Acquisition'],
     },
     {
       name: 'e2e Infosys',
@@ -99,16 +99,27 @@ export const companiesSection = {
       slug: 'elite-pic',
       url: 'https://www.elitepic.co.uk/',
       description:
-        'An IAA formerly OISC approved advisory company specialising in immigration consultancy, sponsorship licences, visa applications and compliance.',
-      tags: ['Sponsor Licences', 'Visas', 'Compliance'],
+        'An IAA (Immigration Advice Authority) approved advisory company specialising in UK immigration consultancy, sponsorship licenses, skilled work visa, ILR applications and compliance. (IAA No. F201700001)',
+      tags: [
+        'Skilled work visa',
+        'ILR',
+        'Sponsor Compliance',
+        'HR Compliance',
+        'UK immigration',
+      ],
     },
     {
       name: 'e2e Cyber Solutions',
       slug: 'e2e-cyber-solutions',
       url: 'https://www.e2ecybersolutions.com/',
       description:
-        'Modern digital marketing, cybersecurity and CRM, BI Solutions that help clients protect their assets and grow their digital presence.',
-      tags: ['Web', 'Marketing', 'Cybersecurity', 'CRM, BI Solutions'],
+        'Modern digital & performance marketing, cybersecurity, bespoke website/application development, CRM, BI Solutions that help clients protect their assets and grow their digital presence.',
+      tags: [
+        'Software Development',
+        'Digital Marketing',
+        'Websites',
+        'CRM & BI Solutions',
+      ],
     },
   ],
 };
